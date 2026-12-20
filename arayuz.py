@@ -4,6 +4,8 @@ import streamlit as st
 
 from recommendation import FilmOneriSistemi
 from favoriler import favorileri_getir, favori_ekle, favori_sil
+from film_detaylari import film_detaylarini_goster
+from gelismis_oneri import gelismis_oneri_goster
 
 
 def uygulamayi_goster():
