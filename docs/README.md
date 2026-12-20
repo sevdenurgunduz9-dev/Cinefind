@@ -1,1 +1,0 @@
-cinefind proje raporu klasörü
